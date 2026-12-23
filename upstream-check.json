@@ -1,0 +1,24 @@
+{
+  "upstream": "https://github.com/google-deepmind/formal-conjectures",
+  "commit": "f7c94ead8e854bbbda427bf4d1238d3a6074a66a",
+  "checks": [
+    {
+      "file": "Erdos864Sqrt2Lean/Basic.lean",
+      "drop_imports": [
+        "Erdos864Sqrt2Lean.Defs"
+      ],
+      "add_imports": [
+        "FormalConjectures.ErdosProblems.«864»"
+      ],
+      "append": [
+        "abbrev Erdos864Sqrt2Check.stmt (c : ℝ) : Prop := ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in Filter.atTop, ∀ A ⊆ Finset.Icc 1 N, Erdos864.HasAtMostOneRepeatedSum A → (#A : ℝ) ≤ (1 + ε) * c * Real.sqrt (N : ℝ)",
+        "example : type_of% @Erdos864.erdos_864 = Erdos864Sqrt2Check.stmt (2 / Real.sqrt 3) := rfl",
+        "example : Erdos864Sqrt2Check.stmt (Real.sqrt 2) := @Erdos864Sqrt2Proof.erdos_864_upper_sqrt_two'",
+        "#print axioms Erdos864Sqrt2Proof.erdos_864_upper_sqrt_two'"
+      ],
+      "axioms_of": [
+        "Erdos864Sqrt2Proof.erdos_864_upper_sqrt_two'"
+      ]
+    }
+  ]
+}
