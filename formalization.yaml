@@ -110,7 +110,7 @@ status:
     Proves Erdos864.erdos_864.variants.upper_bound: for every ε > 0 and all large N, every
     A ⊆ Finset.Icc 1 N with HasAtMostOneRepeatedSum A has #A ≤ (1 + ε) √2 √N. This is
     formal-conjectures erdos_864 with 2/√3 replaced by √2, not erdos_864 itself, which remains
-    open. It is the first Lean proof of the √2 upper bound that we could find.
+    open.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []

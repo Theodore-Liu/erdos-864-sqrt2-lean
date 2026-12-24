@@ -28,7 +28,6 @@ and every `m ≥ 1`. A Lean proof of Lindström's bound already exists: the
 linked from formal-conjectures `erdos_30.variants.lindstrom`. This repository does not use it.
 
 What this repository adds is narrow: a Lean proof of the √2 upper bound, packaged for Palomar.
-It is the first Lean proof of that bound we could find.
 
 ## Related Lean work
 
