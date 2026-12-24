@@ -137,7 +137,7 @@ automation:
         An agent was given the formal-conjectures statement erdos_864 and Weisenberg's forum comment and asked for a proof of the √2 version that passes the gate, including a proof of Lindström's Sidon bound.
   spend_usd: "subscription-based (Claude Max); not tracked per project"
   notes: >-
-    Human role: Jingze Liu chose to submit and is responsible for the submission. Agreement of the statement with formal-conjectures (the same statement with Real.sqrt 2 in place of 2 / Real.sqrt 3, over the upstream definitions) is machine-checked against the pinned commit; the author did not separately audit the statement by hand. No human wrote Lean code. The informal argument is not ours; it is Weisenberg's.
+    Human role: Jingze Liu chose to submit and is responsible for the submission. Agreement of the statement with formal-conjectures (the same statement with Real.sqrt 2 in place of 2 / Real.sqrt 3, over the upstream definitions) is machine-checked against the pinned commit; no human reviewed the proof or audited the statement by hand. No human wrote Lean code. The informal argument is not ours; it is Weisenberg's.
 
 fidelity:
   divergences: >-
@@ -150,8 +150,7 @@ fidelity:
 
 review:
   status: "agent-reviewed"
-  reviewers:
-    - "Jingze Liu (submitter; statement machine-checked against formal-conjectures, not separately audited by hand)"
+  reviewers: []
   notes: >-
     Mechanical: lake build, Comparator, and the formal-conjectures statement match. The
     mathematical argument was not reviewed by an independent human expert.
