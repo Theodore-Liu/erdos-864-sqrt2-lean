@@ -36,8 +36,8 @@ sources:
     note: >-
       Source of the argument formalized here: the split of A at half the repeated sum into two
       Sidon sets, and max_k h(k) + h(N - k) ≤ (√2 + o(1))√N. The comment writes the upper part as
-      A ∩ (n/2, n]; it should be A ∩ (n/2, N] (elements above the repeated sum n also belong to
-      it). The comment takes h(N) = N^{1/2} + o(N^{1/2}) as known; here Lindström's bound is
+      A ∩ (n/2, n]; the proof here uses A ∩ (n/2, N], which also contains the elements above the
+      repeated sum n. The comment takes h(N) = N^{1/2} + o(N^{1/2}) as known; here Lindström's bound is
       proved for that step.
     author_endorsement: "not-contacted"
   - title: "plasma-ai/erdos wiki: research/erdos_864/established_bounds"

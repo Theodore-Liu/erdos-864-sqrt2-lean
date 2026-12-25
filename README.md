@@ -16,8 +16,8 @@ The statement, `Erdos864.erdos_864.variants.upper_bound`, is
 [comment on the erdosproblems.com forum](https://www.erdosproblems.com/forum/thread/864#post-75)
 (11 August 2025): if `n` is the one repeated sum, then `A ∩ [1, n/2]` and `A ∩ (n/2, N]` are
 each Sidon sets, so `|A| ≤ max_k h(k) + h(N - k) ≤ (√2 + o(1)) √N`, where `h` is the largest size
-of a Sidon set. (The comment writes the second part as `A ∩ (n/2, n]`; it should be
-`(n/2, N]`.) The same bound is also derived in the
+of a Sidon set. (We use `A ∩ (n/2, N]`; the comment writes
+`(n/2, n]`.) The same bound is also derived in the
 [plasma-ai/erdos wiki](https://github.com/plasma-ai/erdos/blob/6a6a08b80e6d7e63f10fdddbd408e008b3c73be4/wiki/research/erdos_864/established_bounds.md)
 (`M(N) ≤ √(2N) + O(N^{1/4})`). The mathematics is not ours.
 
